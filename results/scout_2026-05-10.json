@@ -1,0 +1,1335 @@
+{
+  "date": "2026-05-10",
+  "count": 68,
+  "repos": [
+    {
+      "repo_url": "https://github.com/Agents365-ai/awesome-ai-for-science-skills",
+      "name": "Agents365-ai/awesome-ai-for-science-skills",
+      "description": "A curated list of agent Skills (Claude Skills, MCP, Agent SDK) for scientific research — literature, bio, chem, physics, math, lab automation, and more.",
+      "readme_snippet": "> A curated list of agent **Skills** (Claude Skills, Claude Code skills, Anthropic Agent SDK skills, and compatible agentic-skill formats) that accelerate scientific research — from literature review to wet-lab data analysis to autonomous experimentation. **Skill** here means a self-contained, model-invocable capability package — typically a folder with a `SKILL.md` (or equivalent manifest) plus scripts, prompts, and resources that an LLM agent can load on demand. Think of it as a reusable \"expe",
+      "stars": 2,
+      "created_at": "2026-05-10T02:40:39Z",
+      "topics": [
+        "agent-skills",
+        "ai-for-science",
+        "awesome",
+        "awesome-list",
+        "claude-skills",
+        "mcp",
+        "scientific-computing"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/skill-wiki/prime-system",
+      "name": "skill-wiki/prime-system",
+      "description": "Typed atoms, edge graph, lazy projection — a protocol layer for AI knowledge.",
+      "readme_snippet": "<p align=\"center\"> <img src=\"./docs/assets/logo.svg\" alt=\"Skill Wiki\" width=\"420\" /> </p> > Typed atoms, edge graph, lazy projection — a protocol layer for AI knowledge. [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE) [![Spec](https://img.shields.io/badge/spec-v1.0-green.svg)](./spec/PRIME-PROTOCOL-v1.md) [![Node](https://img.shields.io/badge/node-22%2B-brightgreen.svg)](#install) [![CI](https://img.shields.io/badge/ci-parser%20%C2%B7%20compiler%20%C2%B7%20runt",
+      "stars": 2,
+      "created_at": "2026-05-10T03:32:32Z",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "dsl",
+        "knowledge-protocol",
+        "mcp",
+        "protocol",
+        "skill-wiki",
+        "typed-atoms",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/googlarz/betriebsrat",
+      "name": "googlarz/betriebsrat",
+      "description": "Your employer has lawyers. Now you have this. German labour law for employees and works council members — grounded in gesetze-im-internet.de and the complete BetrVG, in plain German or English.",
+      "readme_snippet": "**Know your rights at work — for employees and works council members.** > **[🇩🇪 Deutsche Version weiter unten](#deutsch)** When your employer hands you a dismissal notice, announces a restructuring, or rolls out new monitoring software — you're at a disadvantage. They have legal counsel. You have Google. betriebsrat closes that gap. Describe your situation in plain German or English and get a grounded answer that cites the specific law, the relevant deadline, and what your employer was actually ",
+      "stars": 2,
+      "created_at": "2026-05-10T09:25:49Z",
+      "topics": [
+        "ai-agent",
+        "betriebsrat",
+        "betrvg",
+        "cli",
+        "german-labor-law",
+        "go",
+        "legal",
+        "mcp",
+        "offline",
+        "works-council"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/TharVid/dvarapala",
+      "name": "TharVid/dvarapala",
+      "description": "द्वारपाल — gatekeeper between your LLM and third-party MCP servers. Reads every JSON-RPC message, denies what fails policy, redacts what leaks, audits the rest.",
+      "readme_snippet": "> *द्वारपाल — gatekeeper.* Drop-in security gateway for the Model Context Protocol (MCP). [![CI](https://github.com/TharVid/dvarapala/actions/workflows/ci.yml/badge.svg)](https://github.com/TharVid/dvarapala/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/TharVid/dvarapala?sort=semver)](https://github.com/TharVid/dvarapala/releases/latest) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Docker](https://img.shields.io/badge/ghcr.io-",
+      "stars": 2,
+      "created_at": "2026-05-10T06:17:24Z",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "devsecops",
+        "golang",
+        "kubernetes",
+        "llm-security",
+        "mcp",
+        "model-context-protocol",
+        "prompt-injection",
+        "security-gateway"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/jaysperspective/thebuyside-x402-agent",
+      "name": "jaysperspective/thebuyside-x402-agent",
+      "description": "Buyer-side x402 MCP gateway — let any agent pay any x402 API without seeing a 402 or a wallet",
+      "readme_snippet": "The MCP gateway that lets any AI agent discover and pay x402-priced APIs — without the user wiring payments themselves. `thebuyside-x402-agent` is the canonical buyer-side reference implementation for [x402](https://x402.org), the HTTP 402 payment standard stewarded by the Linux Foundation. Drop it into Claude Code, Claude Desktop, Cursor, or any MCP client, and your agent gains three tools: - **`x402.discover`** — search a curated registry of x402-priced APIs - **`x402.fetch`** — call one (the ",
+      "stars": 1,
+      "created_at": "2026-05-10T10:14:01Z",
+      "topics": [
+        "agents",
+        "base",
+        "crypto-payments",
+        "mcp",
+        "model-context-protocol",
+        "usdc",
+        "x402"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/klodr/eslint-plugin-mcp-security",
+      "name": "klodr/eslint-plugin-mcp-security",
+      "description": "ESLint rules to detect prompt-injection vectors in Model Context Protocol server code",
+      "readme_snippet": "[![npm version](https://img.shields.io/npm/v/eslint-plugin-mcp-security.svg)](https://www.npmjs.com/package/eslint-plugin-mcp-security) [![CI](https://github.com/klodr/eslint-plugin-mcp-security/actions/workflows/ci.yml/badge.svg)](https://github.com/klodr/eslint-plugin-mcp-security/actions/workflows/ci.yml) [![CodeQL](https://github.com/klodr/eslint-plugin-mcp-security/actions/workflows/codeql.yml/badge.svg)](https://github.com/klodr/eslint-plugin-mcp-security/actions/workflows/codeql.yml) [![O",
+      "stars": 1,
+      "created_at": "2026-05-10T05:33:42Z",
+      "topics": [
+        "apache-2",
+        "apache2",
+        "eslint",
+        "eslint-plugin",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "prompt-injection",
+        "prompt-injection-detection",
+        "security",
+        "static-analysis"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/Jungle-Grid/mcp-server",
+      "name": "Jungle-Grid/mcp-server",
+      "description": "MCP server for Jungle Grid lets agents submit, monitor, and retrieve logs from AI workloads.",
+      "readme_snippet": "Run Jungle Grid GPU workloads from MCP-aware AI hosts such as Claude Desktop, Cursor, Windsurf, and MCP Inspector. The server runs locally over stdio and forwards tool calls to the Jungle Grid REST API with your API key. - Node.js 18 or newer - A Jungle Grid API key - Optional: `JUNGLE_GRID_API_URL` for a self-hosted orchestrator For the full submit workflow, the API key needs `jobs:write`. That scope allows estimate, submit, polling, cancellation, and logs for jobs owned by the key's account. `",
+      "stars": 1,
+      "created_at": "2026-05-10T07:39:11Z",
+      "topics": [
+        "ai-agents",
+        "ai-infrastructure",
+        "developer-tools",
+        "gpu",
+        "junglegrid",
+        "mcp",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/aubia-dev/community",
+      "name": "aubia-dev/community",
+      "description": "Public discussions, feedback and roadmap for Aubia.",
+      "readme_snippet": "**English** | [Français](README.fr.md) Public space for Aubia users, beta testers, and early supporters. This repo is the home for community discussions, feedback, and public roadmap visibility. [Join the waitlist on aubia.dev](https://aubia.dev) | [@aubia_dev on X](https://x.com/aubia_dev) | [Aubia on LinkedIn](https://www.linkedin.com/company/aubia-dev) - [What is Aubia](#what-is-aubia) - [How to contribute](#how-to-contribute) - [Public roadmap](#public-roadmap) - [Contact](#contact) - [Code ",
+      "stars": 1,
+      "created_at": "2026-05-10T08:00:44Z",
+      "topics": [
+        "ai-agents",
+        "ai-code-review",
+        "aubia",
+        "byok",
+        "cross-review",
+        "developer-tools",
+        "llm-orchestration",
+        "mcp",
+        "multi-provider",
+        "orchestrator"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/james5101/jobtrack",
+      "name": "james5101/jobtrack",
+      "description": "A flight recorder for job applications — plain-file snapshots, queryable via CLI or AI (MCP).",
+      "readme_snippet": "[![tests](https://github.com/james5101/jobtrack/actions/workflows/test.yml/badge.svg)](https://github.com/james5101/jobtrack/actions/workflows/test.yml) Local-first CLI + MCP server for tracking job applications. A flight recorder, not a filing cabinet. See [jobtrack-brief.md](./jobtrack-brief.md) for the design. ```bash uv sync uv pip install -e \".[dev]\" ``` ```bash jobtrack add --company Valon --role \"Platform Engineer\" \\ --resume ~/resumes/platform.pdf --jd-paste jobtrack add --company Stripe",
+      "stars": 1,
+      "created_at": "2026-05-10T15:58:10Z",
+      "topics": [
+        "claude",
+        "cli",
+        "fastmcp",
+        "job-search",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "python"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/kaditang/agent-wallet-mcp",
+      "name": "kaditang/agent-wallet-mcp",
+      "description": "Non-custodial RWA + yield service for AI agents on Solana. 10 MCP tools — compare yields, quote/buy/sell tokenized US stocks (Backed xStocks) and Ondo USDY treasuries. User signs in their own wallet.",
+      "readme_snippet": "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Solana](https://img.shields.io/badge/chain-Solana-9945FF.svg)](https://solana.com) [![MCP](https://img.shields.io/badge/protocol-MCP-blue.svg)](https://modelcontextprotocol.io) [![Status](https://img.shields.io/badge/status-live%20on%20mainnet-green.svg)](https://solscan.io/tx/55Agf6Dx1DbBTKC5zYdWi9McAUotBQkEiM6AqrAhKCCKBcGByoryTUMQiJuKDbTK5P46GtDCqG6scPnHRxmJEusD) > A non-custodial RWA",
+      "stars": 1,
+      "created_at": "2026-05-10T01:16:19Z",
+      "topics": [
+        "ai-agents",
+        "ai-agents-automation",
+        "claude",
+        "defi",
+        "mcp",
+        "model-context-protocol",
+        "non-custodial",
+        "ondofinance",
+        "rwa",
+        "solana",
+        "tokenized-stocks",
+        "xstocks",
+        "yield"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/mrjhonyvidal/eks-ai-ops-toolkit",
+      "name": "mrjhonyvidal/eks-ai-ops-toolkit",
+      "description": "AI-powered Ops Toolkit for EKS featuring proactive incident resolution and an interactive Slack chatbot with MCP/Strands tool calling.",
+      "readme_snippet": "AI-powered Ops Toolkit for EKS featuring proactive incident resolution and an interactive Slack chatbot with MCP/Strands tool calling. Serverless AI operations toolkit for EKS with two reusable capabilities in one repository: 1. **Proactive AI monitoring**: automatic EKS issue detection, analysis, Slack notification, optional GitHub auto-fix PR. 2. **Interactive Slack bot**: Slack Q&A for EKS troubleshooting using an orchestrator + specialist + MCP-backed tools. Dependency source of truth is `py",
+      "stars": 1,
+      "created_at": "2026-05-10T00:40:43Z",
+      "topics": [
+        "aws",
+        "eks",
+        "mcp",
+        "strands-agents"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/maximbilan/apple-mail-mcp-go",
+      "name": "maximbilan/apple-mail-mcp-go",
+      "description": "Go MCP server for Apple Mail on macOS: read, search, send, and organize Mail.app messages.",
+      "readme_snippet": "[![CI](https://github.com/maximbilan/apple-mail-mcp-go/actions/workflows/ci.yml/badge.svg)](https://github.com/maximbilan/apple-mail-mcp-go/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/maximbilan/apple-mail-mcp-go)](https://github.com/maximbilan/apple-mail-mcp-go/releases) [![License](https://img.shields.io/github/license/maximbilan/apple-mail-mcp-go?cacheSeconds=300)](https://github.com/maximbilan/apple-mail-mcp-go/blob/main/LICENSE) `apple-mail-mcp` is a Go Mod",
+      "stars": 0,
+      "created_at": "2026-05-10T07:45:20Z",
+      "topics": [
+        "apple-mail",
+        "applescript",
+        "claude-code",
+        "claude-desktop",
+        "golang",
+        "macos",
+        "mail-app",
+        "mcp",
+        "model-context-protocol"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/deepelementlab/open-krowork",
+      "name": "deepelementlab/open-krowork",
+      "description": "Turn natural language into local desktop apps. Open-source KroWork for Claude Code — describe what you want, get a working Flask app with a desktop shortcut. 33 MCP tools, auto-code generation, web scraping, scheduling, cross-device sync. Zero tokens after creation, all data stays local.",
+      "readme_snippet": "<p align=\"center\"> <img width=\"200\" height=\"200\" alt=\"workFlow\" src=\"https://github.com/user-attachments/assets/41cebbbc-f2f4-464e-baa1-d83ecc290998\" /> </p> <p align=\"center\"> <img src=\"https://img.shields.io/badge/Claude_Code-MCP_Server-blue?style=for-the-badge\" alt=\"Claude Code MCP\"> <img src=\"https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white\" alt=\"Python\"> <img src=\"https://img.shields.io/badge/License-MIT-green?style=for-the-badge\" alt=\"License\"",
+      "stars": 1,
+      "created_at": "2026-05-10T02:55:20Z",
+      "topics": [
+        "ai-agent",
+        "automation",
+        "claude-code",
+        "code-generation",
+        "desktop-app",
+        "flask",
+        "local-first",
+        "mcp",
+        "no-code",
+        "web-scrapping"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/HopiumLab/skymem-io",
+      "name": "HopiumLab/skymem-io",
+      "description": "The trusted state layer for persistent AI agents. Structured cognition, audit-grade observability, MCP-native. Self-hostable. ELv2.",
+      "readme_snippet": "**The trusted state layer for persistent AI agents.** Memory that knows what changed, what's contradicted, what's superseded, and why — with full provenance. Built for AI engineering teams first (Claude Code · Cursor · agentic frameworks). Same engine extends to teams, vertical SaaS, and audit-grade enterprise. > _This repo (`HopiumLab/skymem-io`) is the source-available reference implementation. Bring your own LLM keys (Anthropic + Cohere), data stays on your machine. Elastic License v2 — self-",
+      "stars": 2,
+      "created_at": "2026-05-10T14:57:42Z",
+      "topics": [
+        "agent-memory",
+        "agents",
+        "ai",
+        "claude-code",
+        "cursor",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "memory",
+        "rag"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/maxylev/searchfetch",
+      "name": "maxylev/searchfetch",
+      "description": "Fault-tolerant MCP Server for Stealth Web Search and Fetching",
+      "readme_snippet": "A maximum fault-tolerant, stealth-enabled Model Context Protocol (MCP) server for web searching and content fetching. Built specifically for AI Agents (Cursor, Claude Desktop, OpenHands), it completely bypasses bot detection (Cloudflare Turnstile, Datadome), dynamically handles SPAs/React, and converts bloat into token-optimized Markdown. * **Maximum Fault Tolerance:** Implements auto-healing browser sessions, grace-period timeouts for clunky SPAs, and network-level aborting of tracking scripts ",
+      "stars": 1,
+      "created_at": "2026-05-10T01:33:37Z",
+      "topics": [
+        "browser",
+        "cloakbrowser",
+        "mcp",
+        "mcp-server",
+        "webfetch",
+        "websearch"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/LichAmnesia/openseek",
+      "name": "LichAmnesia/openseek",
+      "description": "OpenSeek - 广度求索: open-source TUI coding agent with multi-provider routing, MCP, LSP, and Plan/Agent/YOLO modes.",
+      "readme_snippet": "> 中文: [README-zh.md](./README-zh.md) > Website: https://openseek.dev/ Open-source TUI coding agent — a TypeScript / Bun monorepo. Lightweight terminal coding companion with multi-provider routing (OpenAI-compatible / Anthropic / Bedrock / Vertex / Azure), 50+ tools, 100+ slash commands, Plan / Agent / YOLO modes, MCP client, LSP feedback, and a headless HTTP/SSE runtime API. - macOS or Linux (Windows: use WSL2) - [Bun](https://bun.sh) ≥ 1.3 — **required at runtime, not optional.** The codebase u",
+      "stars": 1,
+      "created_at": "2026-05-10T01:47:22Z",
+      "topics": [
+        "ai-agent",
+        "bun",
+        "cli",
+        "coding-agent",
+        "lsp",
+        "mcp",
+        "tui",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/Steph-ux/android-mcp",
+      "name": "Steph-ux/android-mcp",
+      "description": "Full Android control from any AI agent — Claude, OpenCode, Windsurf, Cursor… 7 categorical MCP tools · 90fps live viewer · WiFi ADB · zero app to install",
+      "readme_snippet": "> **Full Android control from any AI agent** — Claude, OpenCode, Windsurf, Cursor… > 7 categorical MCP tools · 90fps live viewer · WiFi ADB · zero app to install --- ```python android_screen(action=\"screenshot\")                          # PNG capture android_screen(action=\"ocr\")                                 # visible text android_interact(action=\"tap\", params={\"x\": 540, \"y\": 960}) # tap android_interact(action=\"find\", params={\"text\": \"Send\"})     # find + tap android_system(action=\"battery\") ",
+      "stars": 0,
+      "created_at": "2026-05-10T00:12:42Z",
+      "topics": [
+        "adb",
+        "ai-agent",
+        "automation",
+        "claude-code",
+        "codex",
+        "cursor",
+        "mcp",
+        "opencode",
+        "python",
+        "scrcpy",
+        "uiautomator2",
+        "windsurf"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/prodkit-labs/fastapi-mcp-production-kit",
+      "name": "prodkit-labs/fastapi-mcp-production-kit",
+      "description": "FastAPI MCP production kit with local tool auth, scopes, quotas, audit, provider fallback, and web-access boundaries.",
+      "readme_snippet": "![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![FastAPI](https://img.shields.io/badge/FastAPI-MCP%20safety-009688) ![License: MIT](https://img.shields.io/badge/license-MIT-green) A local-first FastAPI and MCP safety kit for turning internal HTTP APIs into controlled MCP tools. Most MCP examples show how to expose a tool. This repo focuses on what teams need before agents can use those tools safely: local credentials, per-tool scopes, quota checks, audit events, web-access boundarie",
+      "stars": 0,
+      "created_at": "2026-05-10T10:24:36Z",
+      "topics": [
+        "audit",
+        "auth",
+        "fastapi",
+        "mcp",
+        "production-kit",
+        "quotas"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/veto-protocol/claude-plugin",
+      "name": "veto-protocol/claude-plugin",
+      "description": "The boundary between Claude Code and money — Veto plugin: policy + risk engine + on-chain hard-stop for AI agent payments.",
+      "readme_snippet": "The boundary between Claude Code and money. This plugin makes Claude Code spend-aware. Three slash commands, an MCP server with the policy engine attached, and a `PreToolUse` hook that intercepts payment-like tool calls before they execute. ``` ┌─────────────────────────────┐ │   you in Claude Code        │ └────────────────┬────────────┘ │ \"pay $5 to api.weather.x402.io\" ▼ ┌──────────────────────────────────┐ │  /veto:authorize  (this plugin)  │ └────────────────┬─────────────────┘ │ ┌─────────",
+      "stars": 0,
+      "created_at": "2026-05-10T10:20:04Z",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "mcp",
+        "payments",
+        "policy-engine",
+        "x402"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/agentruntimecontrolprotocol/csharp-sdk",
+      "name": "agentruntimecontrolprotocol/csharp-sdk",
+      "description": "C# / .NET reference SDK for ARCP (Agent Runtime Control Protocol).",
+      "readme_snippet": "Reference C# / .NET 10 implementation of the [Agent Runtime Control Protocol (ARCP) v1.0](RFC-0001-v2.md). > Status: **v0.1 in development.** See [PLAN.md](PLAN.md) for scope and phase > ordering, and [CONFORMANCE.md](CONFORMANCE.md) for the implemented vs. > deferred surfaces. Prerequisites: .NET 10 SDK (10.0.x). Pinned via `global.json`. ```sh git clone <repo-url> cd csharp-sdk dotnet build -c Release dotnet test  -c Release dotnet run   --project samples/01.MinimalSession ``` - `ARCP` — proto",
+      "stars": 0,
+      "created_at": "2026-05-10T16:45:12Z",
+      "topics": [
+        "agent-protocol",
+        "agent-runtime-control-protocol",
+        "agents",
+        "ai-agents",
+        "arcp",
+        "csharp",
+        "dotnet",
+        "durable-execution",
+        "human-in-the-loop",
+        "llm",
+        "mcp",
+        "sdk",
+        "streaming"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/pmarmaroli/vocametrix-mcp",
+      "name": "pmarmaroli/vocametrix-mcp",
+      "description": "Official Model Context Protocol (MCP) server for Vocametrix — bring clinical voice analysis (AVQI, DSI, jitter/shimmer, pronunciation assessment, prosody similarity, and 40+ more) into Claude, Cursor, Zed, Windsurf, and any MCP-compatible agent.",
+      "readme_snippet": "Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [Vocametrix](https://www.vocametrix.com) voice analysis API. Gives any MCP-compatible AI assistant (Claude Desktop, Cursor, Cline, etc.) direct access to clinical voice metrics, pronunciation assessment, speech transcription, and AI-powered therapy planning. Add to `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) or `%APPDATA%\\Claude\\claude_desktop_config.json` (Windows): ```json { \"mcpServ",
+      "stars": 0,
+      "created_at": "2026-05-10T09:59:09Z",
+      "topics": [
+        "acoustic-analysis",
+        "agentic",
+        "ai-agents",
+        "avqi",
+        "claude",
+        "claude-desktop",
+        "cursor",
+        "dysphonia",
+        "healthcare-api",
+        "llm-tools",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "praat",
+        "pronunciation-assessment",
+        "slp",
+        "speech-therapy",
+        "vocametrix",
+        "voice-analysis",
+        "zed"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/kynosure-ai/norma-mcp-server",
+      "name": "kynosure-ai/norma-mcp-server",
+      "description": "NORMA MCP Server — EU compliance corpus across 8 frameworks via MCP. By Kynosure.",
+      "readme_snippet": "> **Status:** Bootstrap. v1.0.0 lands when Phase 41 closes. NORMA — EU compliance corpus across 8 frameworks (NIS2, DORA, ISO 27001, ISO 42001, EU AI Act, ISO 22301, ISO 27701, CRA) — exposed as a free, hosted Model Context Protocol (MCP) server by Kynosure. This repository is the public source code of the live service running at `https://norma-mcp.kynosure.ai/mcp`. The full install snippet, tool catalogue, and FAQ land here when Phase 41 ships. NORMA reaches you through two equally first-class ",
+      "stars": 0,
+      "created_at": "2026-05-10T12:43:36Z",
+      "topics": [
+        "compliance",
+        "dora",
+        "eu-ai-act",
+        "iso-27001",
+        "iso-42001",
+        "kynosure",
+        "mcp",
+        "nis2"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/hjs-spec/jep-claude-replay",
+      "name": "hjs-spec/jep-claude-replay",
+      "description": "Replay Claude agent sessions with JEP-style accountability events, delegation lineage, verification state, and replayable execution timelines.",
+      "readme_snippet": "This project turns Claude-style agent sessions into replayable accountability timelines. **This is an experimental Claude session replay prototype aligned with JEP-style event semantics. It is not a normative JEP implementation and does not provide legal, compliance, or production security guarantees.** `jep-claude-replay` is not ordinary logging, not another agent framework, and not a Claude replacement. It is a replay layer that maps Claude/MCP-style execution into Judgment, Delegation, Verifi",
+      "stars": 0,
+      "created_at": "2026-05-10T02:41:13Z",
+      "topics": [
+        "agent-runtime",
+        "ai-accountability",
+        "claude",
+        "delegation",
+        "jep",
+        "lineage",
+        "mcp",
+        "replay",
+        "replayable-systems",
+        "runtime",
+        "verification"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/prodkit-labs/fastapi-mcp-enterprise-production-kit",
+      "name": "prodkit-labs/fastapi-mcp-enterprise-production-kit",
+      "description": "Production-ready FastAPI MCP enterprise kit with endpoint registry, scopes, request boundaries, and audit fixtures.",
+      "readme_snippet": "![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![FastAPI](https://img.shields.io/badge/FastAPI-endpoint%20tools-009688) ![License: MIT](https://img.shields.io/badge/license-MIT-green) A local-first kit for exposing selected FastAPI endpoints as MCP-style tools with organization-grade controls. Most endpoint-to-tool examples focus on conversion. This repo focuses on what teams need before exposing internal endpoints: an explicit registry, per-tool scopes, header allow-lists, audit ev",
+      "stars": 0,
+      "created_at": "2026-05-10T10:15:33Z",
+      "topics": [
+        "audit",
+        "enterprise",
+        "fastapi",
+        "mcp",
+        "production-kit",
+        "scopes"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/agentruntimecontrolprotocol/typescript-sdk",
+      "name": "agentruntimecontrolprotocol/typescript-sdk",
+      "description": "TypeScript / Node.js reference SDK for ARCP (Agent Runtime Control Protocol).",
+      "readme_snippet": "Reference implementation of [RFC 0001 v2 — Agent Runtime Control Protocol](./RFC-0001-v2.md), targeting Node.js 22 LTS or newer. This is the **v0.1** cut: comprehensive on protocol fundamentals (envelope, sessions, jobs, streams, human-in-the-loop, permissions, leases, subscriptions, artifacts, resume, error model, extensions) and deliberately deferred on the rest. See [CONFORMANCE.md](./CONFORMANCE.md) for a section-by-section status. ```sh pnpm install pnpm typecheck pnpm test pnpm tsx example",
+      "stars": 0,
+      "created_at": "2026-05-10T16:45:42Z",
+      "topics": [
+        "agent-protocol",
+        "agent-runtime-control-protocol",
+        "agents",
+        "ai-agents",
+        "arcp",
+        "durable-execution",
+        "human-in-the-loop",
+        "llm",
+        "mcp",
+        "nodejs",
+        "sdk",
+        "streaming",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/jwt-mcp",
+      "name": "MukundaKatta/jwt-mcp",
+      "description": "MCP server: decode and inspect JSON Web Tokens (JWTs).",
+      "readme_snippet": "[![npm](https://img.shields.io/npm/v/@mukundakatta/jwt-mcp.svg)](https://www.npmjs.com/package/@mukundakatta/jwt-mcp) [![mcp](https://img.shields.io/badge/protocol-MCP-blue.svg)](https://modelcontextprotocol.io) MCP server: decode a JWT to inspect its header and claims. **No verification.** This is for debugging — never use the decoded body for auth decisions. ```json { \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjMifQ.signature\" } ``` → ```json { \"header\": { \"alg\": \"HS256\" }, \"payload\": { \"sub\"",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:15Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/edihasaj/guiport",
+      "name": "edihasaj/guiport",
+      "description": "Playwright for desktop apps, built for coding agents. macOS first; Windows/Linux on the roadmap.",
+      "readme_snippet": "<p align=\"center\"> <img src=\"assets/logo.svg\" width=\"520\" alt=\"guiport\"/> </p> <p align=\"center\"><em>Playwright for desktop apps, built for coding agents.</em></p> <p align=\"center\"><strong>macOS shipped · Linux + Windows coming.</strong></p> <p align=\"center\"> <a href=\"https://github.com/edihasaj/guiport/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/edihasaj/guiport/actions/workflows/ci.yml/badge.svg\"/></a> <img alt=\"License\" src=\"https://img.shields.io/badge/license-MIT-blue.",
+      "stars": 0,
+      "created_at": "2026-05-10T17:12:22Z",
+      "topics": [
+        "accessibility",
+        "ai-agents",
+        "automation",
+        "cli",
+        "desktop-automation",
+        "macos",
+        "mcp",
+        "swift",
+        "testing",
+        "ux-automation"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/joemunene-by/ghostloop",
+      "name": "joemunene-by/ghostloop",
+      "description": "The agent loop, embodied. Tool-using runtime + fail-closed safety pipeline + sim-first execution + statistically-rigorous bench harness + post-hoc analysis (counterfactual replay, causal attribution, LLM judge, property mining) for embodied AI. Sister project to GhostLM.",
+      "readme_snippet": "<div align=\"center\"> <img src=\"assets/ghostloop_wordmark.png\" alt=\"ghostloop\" width=\"560\"> **The agent loop, embodied.** A tool-using agent runtime, fail-closed safety pipeline, statistically-rigorous bench harness, and sim-first execution layer for embodied AI. Sister project to [GhostLM](https://github.com/joemunene-by/GhostLM). **Now live:** [`pip install ghostloop`](https://pypi.org/project/ghostloop/) · [interactive demo](https://huggingface.co/spaces/Ghostgim/ghostloop-demo) · 11 releases ",
+      "stars": 0,
+      "created_at": "2026-05-10T12:37:28Z",
+      "topics": [
+        "agent",
+        "causal-inference",
+        "constrained-mdp",
+        "counterfactual",
+        "embodied-ai",
+        "from-scratch",
+        "gymnasium",
+        "mcp",
+        "mujoco",
+        "policy-gates",
+        "property-mining",
+        "robotics",
+        "ros2",
+        "safe-rl",
+        "safety",
+        "sim-first",
+        "sim2real",
+        "stl",
+        "tool-use",
+        "vla"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/agentruntimecontrolprotocol/rust-sdk",
+      "name": "agentruntimecontrolprotocol/rust-sdk",
+      "description": "Rust reference SDK for ARCP (Agent Runtime Control Protocol).",
+      "readme_snippet": "Rust reference implementation of the **Agent Runtime Control Protocol (ARCP)** v1.0. The protocol is defined in [`RFC-0001-v2.md`](./RFC-0001-v2.md), which ships inside the crate. The crate's job is to make that document executable. > **Status:** v0.1, built across seven hard-gated phases (see > [`PLAN.md`](./PLAN.md) and the `phase N: ...` commits). Per-section RFC > status lives in [`CONFORMANCE.md`](./CONFORMANCE.md). - Envelope and message-type surface (RFC §6, §7) for every in-scope variant",
+      "stars": 0,
+      "created_at": "2026-05-10T16:45:34Z",
+      "topics": [
+        "agent-protocol",
+        "agent-runtime-control-protocol",
+        "agents",
+        "ai-agents",
+        "arcp",
+        "durable-execution",
+        "human-in-the-loop",
+        "llm",
+        "mcp",
+        "rust",
+        "sdk",
+        "streaming"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/yksanjo/wax-mcp-server",
+      "name": "yksanjo/wax-mcp-server",
+      "description": "MCP server for the WAX blockchain — let AI agents query balances, NFTs, prices, and transactions",
+      "readme_snippet": "[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-00D4AA)](https://modelcontextprotocol.io) [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](https://github.com/yksanjo/wax-mcp-server/pulls) **Let AI agents interact with the WAX blockchain.** Q",
+      "stars": 0,
+      "created_at": "2026-05-10T14:19:25Z",
+      "topics": [
+        "ai",
+        "blockchain",
+        "mcp",
+        "model-context-protocol",
+        "nft",
+        "python",
+        "wax",
+        "wax-blockchain"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/David-Wu1119/mcpguard",
+      "name": "David-Wu1119/mcpguard",
+      "description": "Local firewall, scanner, and audit logger for MCP servers. Auto-discovers Claude Desktop / Cursor / Windsurf / VS Code configs and flags risky tool servers — leaked secrets, curl|bash installers, sensitive paths, unpinned packages.",
+      "readme_snippet": "[![ci](https://github.com/David-Wu1119/mcpguard/actions/workflows/ci.yml/badge.svg)](https://github.com/David-Wu1119/mcpguard/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Node 18+](https://img.shields.io/badge/node-18+-339933.svg)](https://nodejs.org/) > Local firewall, scanner, and audit logger for MCP servers and AI-agent tool calls. `mcpguard` discovers the MCP servers Claude Desktop, Claude Code, Cursor, Windsurf, and VS Code ha",
+      "stars": 0,
+      "created_at": "2026-05-10T17:23:59Z",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "claude",
+        "claude-desktop",
+        "cursor",
+        "llm-security",
+        "mcp",
+        "model-context-protocol",
+        "owasp-llm",
+        "security-tools",
+        "supply-chain-security",
+        "windsurf"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/zekebuilds-lab/captcha-mcp",
+      "name": "zekebuilds-lab/captcha-mcp",
+      "description": "MCP server for PoW + Lightning agent auth — charge AI agents per-call without accounts. npm: @powforge/captcha-mcp",
+      "readme_snippet": "**Charge AI agents per-call without accounts.** PoW solve = free tier. Lightning payment = paid tier. OpenAI's Sora API does not let you charge per call. Anthropic's billing does not pass through to your tools. If you ship an MCP server today and an autonomous agent finds it, you eat the bill. This is the gate. Three tools over stdio or HTTP. Stdlib only. ```bash npx -y @powforge/captcha-mcp ``` That is it. No install, no config, no API key. The server starts on stdio and waits for an MCP client",
+      "stars": 0,
+      "created_at": "2026-05-10T01:22:56Z",
+      "topics": [
+        "agent-auth",
+        "captcha",
+        "l402",
+        "lightning",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "proof-of-work"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/David-Wu1119/MCPBench",
+      "name": "David-Wu1119/MCPBench",
+      "description": "A report card for any MCP server. Scores schema quality, latency, description safety, and permission clarity — with a letter grade and a Shields.io badge for your README.",
+      "readme_snippet": "[![ci](https://github.com/David-Wu1119/MCPBench/actions/workflows/ci.yml/badge.svg)](https://github.com/David-Wu1119/MCPBench/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Node 18+](https://img.shields.io/badge/node-18+-339933.svg)](https://nodejs.org/) > A report card for any MCP server. `mcpbench` spawns an MCP server, speaks JSON-RPC at it, and grades it across four categories: **schema quality**, **latency**, **description safety",
+      "stars": 0,
+      "created_at": "2026-05-10T17:56:33Z",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "benchmark",
+        "claude",
+        "developer-tools",
+        "llm-security",
+        "mcp",
+        "model-context-protocol",
+        "owasp-llm",
+        "scoring",
+        "security-tools"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/ravikiranpagidi/mcp-doctor",
+      "name": "ravikiranpagidi/mcp-doctor",
+      "description": "A friendly production-readiness scanner for Model Context Protocol servers.",
+      "readme_snippet": "MCP Doctor is a friendly production-readiness scanner for Model Context Protocol servers. It helps developers answer one simple question: > Is this MCP server safe, observable, documented, and friendly enough for real users? The first version focuses on practical checks that contributors can understand and extend: - risky tools that touch files, shell commands, network calls, or databases - missing authentication and permission documentation - missing audit logs, tracing, or monitoring - committ",
+      "stars": 0,
+      "created_at": "2026-05-10T18:30:57Z",
+      "topics": [
+        "ai-agents",
+        "cli",
+        "developer-tools",
+        "mcp",
+        "model-context-protocol",
+        "observability",
+        "open-source",
+        "production-readiness",
+        "security",
+        "static-analysis"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/JefferyChenjy/annualmetrics-mcp",
+      "name": "JefferyChenjy/annualmetrics-mcp",
+      "description": "Open-source MCP server for verified financial metrics from annual reports.",
+      "readme_snippet": "Open-source MCP server for extracting, verifying, and querying financial metrics from annual reports. **Annual reports are messy. Your AI agent deserves verified numbers.** Annual report tables break. Units drift. Year columns shift. LLMs can misread rows. AnnualMetrics MCP provides a safer workflow: ```text Annual report metrics -> source pages and source text -> confidence and quality flags -> safeOnly filtering -> manual verification queue -> verified draft workflow -> MCP tools for agents ``",
+      "stars": 1,
+      "created_at": "2026-05-10T14:57:48Z",
+      "topics": [
+        "ai-agents",
+        "annual-reports",
+        "finance",
+        "financial-analysis",
+        "financial-data",
+        "mcp",
+        "model-context-protocol",
+        "typescript",
+        "valuation"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/rogerchappel/mcpseal",
+      "name": "rogerchappel/mcpseal",
+      "description": "Local-first MCP config risk linter for agent server definitions",
+      "readme_snippet": "MCPSeal is a no-network MCP config linter. It explains risky server commands, environment exposure, broad filesystem access, and suspicious tool descriptions before an agent connects to those tools. It is built for local review and CI evidence: deterministic Markdown/JSON output, redaction on by default, and explicit `--fail-on` gates. MCP configs are powerful launch plans. A single server entry can grant an agent shell execution, broad filesystem reads, Docker access, or credential-bearing envi",
+      "stars": 0,
+      "created_at": "2026-05-10T08:42:36Z",
+      "topics": [
+        "agent-tools",
+        "cli",
+        "linter",
+        "mcp",
+        "model-context-protocol",
+        "security",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/aussierobots/turul-rpc",
+      "name": "aussierobots/turul-rpc",
+      "description": "Typed JSON-RPC 2.0 framework for Rust. Handlers return domain errors; the dispatcher owns the wire. Includes spec-conformant batch processing.",
+      "readme_snippet": "> Typed JSON-RPC 2.0 framework for Rust. Handlers return domain errors; the dispatcher owns the wire. `turul-rpc` is the generic RPC core extracted from the [turul-mcp-framework](https://github.com/aussierobots/turul-mcp-framework). It powers `turul-mcp` but knows nothing about MCP, and is usable on its own. | Crate | Purpose | |---|---| | [`turul-rpc-core`](crates/turul-rpc-core)       | Pure JSON-RPC 2.0 wire types — request, response, notification, error. No async, no codec helpers. | | [`tur",
+      "stars": 0,
+      "created_at": "2026-05-10T00:37:29Z",
+      "topics": [
+        "async",
+        "json-rpc",
+        "jsonrpc-2-0",
+        "mcp",
+        "model-context-protocol",
+        "rpc",
+        "rust",
+        "tokio"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/ToolOracle/paymentoracle",
+      "name": "ToolOracle/paymentoracle",
+      "description": "Verifiable multi-rail payment receipts for autonomous agents — USDC, EURC on Base, XRP, RLUSD on XRPL. ES256K-signed.",
+      "readme_snippet": "**Verifiable multi-rail payment receipts for autonomous agents.** PaymentOracle issues ES256K-signed, externally verifiable receipts for x402 payments across four payment rails. One signing key, one schema, one verify snippet — regardless of which chain settled the underlying transfer. [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.tooloracle%2Fpaymentoracle-10B898)](https://registry.modelcontextprotocol.io/v0/servers?search=tooloracle) [![License: MIT](https://img.shields.io/badg",
+      "stars": 0,
+      "created_at": "2026-05-10T07:04:34Z",
+      "topics": [
+        "agent-economy",
+        "agentic-payments",
+        "autonomous-agents",
+        "base-mainnet",
+        "es256k",
+        "eurc",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "payment-receipts",
+        "rlusd",
+        "secp256k1",
+        "usdc",
+        "verifiable-payments",
+        "x402",
+        "x402-protocol",
+        "xrp",
+        "xrpl"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/catesandrew/bambu-cli-mcp",
+      "name": "catesandrew/bambu-cli-mcp",
+      "description": "AI-native 3D printing pipelines via MCP. Mesh splitting, dowel connectors, and BambuStudio project export as LLM-callable tools.",
+      "readme_snippet": "AI-native 3D printing pipelines via [MCP](https://modelcontextprotocol.io). Turn natural language into print-ready manufacturing packages. Two MCP servers expose 22 tools that chain mesh geometry operations and BambuStudio CLI orchestration into declarative manufacturing workflows — from STL to sliced, split, connector-equipped 3MF projects. **[Documentation](https://catesandrew.github.io/bambu-cli-mcp)** | **[Architecture Decisions](docs/adr/)** | **[Examples](examples/)** ``` \"Scale this ramp ",
+      "stars": 0,
+      "created_at": "2026-05-10T17:08:49Z",
+      "topics": [
+        "3d-printing",
+        "bambu-studio",
+        "manufacturing",
+        "mcp",
+        "mesh-processing",
+        "model-context-protocol",
+        "stl",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/niyamvora/shinobidata",
+      "name": "niyamvora/shinobidata",
+      "description": "Portfolio analytics + 360° US-equity research as an MCP server. 32 OAuth-protected tools for Claude, ChatGPT, and any MCP-compatible client. Live at https://mcp.shinobidata.com",
+      "readme_snippet": "<picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.svg\"> <img src=\"assets/logo-light.svg\" alt=\"ShinobiData\" width=\"96\" align=\"right\" /> </picture> Hook your AI client up to a real portfolio analyst. 32 tools for portfolio tracking, performance against benchmarks, fundamentals, sector and market views, screening, news. US equities, OAuth, free. Works with Claude Desktop, ChatGPT (Plus / Teams / Enterprise), and any other MCP client. [![MCP Registry](https://img.shield",
+      "stars": 0,
+      "created_at": "2026-05-10T04:36:05Z",
+      "topics": [
+        "ai-tools",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-desktop",
+        "deep-research",
+        "finance",
+        "financial-data",
+        "fintech",
+        "investing",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "oauth2",
+        "openai",
+        "portfolio",
+        "portfolio-tracker",
+        "stock-analysis",
+        "stocks",
+        "us-stock-market"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/count-mcp",
+      "name": "MukundaKatta/count-mcp",
+      "description": "MCP server: count lines, words, chars, code points, paragraphs, and bytes in text.",
+      "readme_snippet": "[![npm](https://img.shields.io/npm/v/@mukundakatta/count-mcp.svg)](https://www.npmjs.com/package/@mukundakatta/count-mcp) [![mcp](https://img.shields.io/badge/protocol-MCP-blue.svg)](https://modelcontextprotocol.io) MCP server: counts for text — lines, words, characters, code points, paragraphs, byte length. ```json { \"text\": \"Hello world.\\n\\nSecond paragraph 🌍.\" } ``` → ```json { \"lines\": 3, \"words\": 5, \"chars\": 33, \"code_points\": 31, \"paragraphs\": 2, \"bytes\": 36 } ``` ```json { \"mcpServers\": {",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:00Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/yksanjo/sol-mcp-server",
+      "name": "yksanjo/sol-mcp-server",
+      "description": "The most comprehensive MCP server for Solana — balances, tokens, NFTs, swaps, transactions, wallet analysis, and DeFi data",
+      "readme_snippet": "[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-00D4AA)](https://modelcontextprotocol.io) [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](https://github.com/yksanjo/sol-mcp-server/pulls) **The most comprehensive MCP server for Solana.** Let",
+      "stars": 0,
+      "created_at": "2026-05-10T15:47:36Z",
+      "topics": [
+        "blockchain",
+        "crypto",
+        "defi",
+        "jupiter",
+        "mcp",
+        "model-context-protocol",
+        "python",
+        "solana",
+        "web3"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/ofmapi/ofmapi-mcp",
+      "name": "ofmapi/ofmapi-mcp",
+      "description": "Model Context Protocol server for OFMAPI — talk to your OnlyFans accounts from Claude, ChatGPT, Cursor, Manus",
+      "readme_snippet": "<div align=\"center\"> [![npm version](https://img.shields.io/npm/v/@ofmapi/mcp?style=flat-square&color=00aff0&label=%40ofmapi%2Fmcp)](https://www.npmjs.com/package/@ofmapi/mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-00aff0?style=flat-square)](LICENSE) [![Docs](https://img.shields.io/badge/Docs-docs.ofmapi.com-00aff0?style=flat-square)](https://docs.ofmapi.com/integrations/mcp) [![Status](https://img.shields.io/badge/Status-status.ofmapi.com-22c55e?style=flat-square)](https://st",
+      "stars": 0,
+      "created_at": "2026-05-10T08:12:41Z",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "creator-economy",
+        "cursor",
+        "manus",
+        "mcp",
+        "model-context-protocol",
+        "of-api",
+        "onlyfans",
+        "onlyfans-api"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/Mizuki-OHASHI/microbit-mcp",
+      "name": "Mizuki-OHASHI/microbit-mcp",
+      "description": "Control a BBC micro:bit v2 from Claude Desktop or any MCP-compatible LLM client over USB serial — exposes LED, button, sensor, and audio tools",
+      "readme_snippet": "micro:bit v2 を **MCP 経由で自然言語から操る** ためのリポ。 LLM 側は Claude Desktop（サブスク内、API 鍵不要）を想定。 ``` [Claude Desktop] ── stdio MCP ──▶ [MCP server] ── USB serial ──▶ [micro:bit] ``` 公開されているツール（19 種）: - 表示: `display_text` / `show_number` / `show_icon` / `show_bitmap` / `set_pixel` / `clear_display` - アイコン辞書: `list_icons` - 音: `play_sound` / `play_melody` / `play_notes` / `list_melodies` - センサ: `get_button` / `get_buttons` / `get_acceleration` / `get_heading` / `get_temperature` / `get_light_level` / `get_sound",
+      "stars": 0,
+      "created_at": "2026-05-10T08:05:01Z",
+      "topics": [
+        "agent",
+        "apple-silicon",
+        "claude",
+        "claude-desktop",
+        "llm",
+        "makecode",
+        "mcp",
+        "micro-bit",
+        "microbit",
+        "mlx",
+        "model-context-protocol",
+        "python",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/treasonking/MCP_Tool_Poisoning_Detector",
+      "name": "treasonking/MCP_Tool_Poisoning_Detector",
+      "description": "Static security scanner for detecting MCP Tool Poisoning risks in AI agent tool metadata.",
+      "readme_snippet": "[![MCP Tool Poisoning Scan](https://github.com/treasonking/MCP_Tool_Poisoning_Detector/actions/workflows/scan.yml/badge.svg)](https://github.com/treasonking/MCP_Tool_Poisoning_Detector/actions/workflows/scan.yml) MCP Tool Poisoning Detector is a static security scanner for detecting malicious natural-language instructions and permission-description mismatches in MCP tool metadata. MCP 서버의 tool metadata, description, parameter description, README, config 파일을 정적 분석하여 AI Agent를 속이는 Tool Poisoning 위",
+      "stars": 0,
+      "created_at": "2026-05-10T13:00:13Z",
+      "topics": [
+        "agent-security",
+        "ai-security",
+        "llm-security",
+        "mcp",
+        "model-context-protocol",
+        "prompt-injection",
+        "python",
+        "security-scanner",
+        "static-analysis",
+        "tool-poisoning"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/Onplana/onplana-mcp-server",
+      "name": "Onplana/onplana-mcp-server",
+      "description": "Official MCP server and TypeScript client for Onplana — connect Claude, ChatGPT, Cursor, and any MCP-compatible AI agent to your project portfolio.",
+      "readme_snippet": "Open-source TypeScript Model Context Protocol building blocks, extracted from [Onplana](https://onplana.com)'s production MCP deployment. Two packages: - **[`onplana-mcp-server`](./packages/server-template)** — server template. Streamable HTTP transport, Bearer auth, prompt-injection containment, pluggable dispatcher. - **[`onplana-mcp-client`](./packages/client)** — typed TypeScript client SDK for calling the public Onplana MCP endpoint at `https://api.onplana.com/api/mcp/v1`. [![CI](https://gi",
+      "stars": 0,
+      "created_at": "2026-05-10T16:04:55Z",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "microsoft-project-alternative",
+        "model-context-protocol",
+        "pmo",
+        "project-management",
+        "project-portfolio-management",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/slug-mcp",
+      "name": "MukundaKatta/slug-mcp",
+      "description": "MCP server: slugify strings for URLs/filenames. Unicode-aware, configurable separator, case folding.",
+      "readme_snippet": "[![npm](https://img.shields.io/npm/v/@mukundakatta/slug-mcp.svg)](https://www.npmjs.com/package/@mukundakatta/slug-mcp) [![mcp](https://img.shields.io/badge/protocol-MCP-blue.svg)](https://modelcontextprotocol.io) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) MCP server: slugify strings for URLs/filenames. Unicode-aware (NFKD-folds diacritics), configurable separator, case folding, length cap. ```json { \"text\": \"Crème brûlée — what a deal!\" } ``` → ```json { \"slug\": \"c",
+      "stars": 0,
+      "created_at": "2026-05-10T16:38:56Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/mrabbani/mcp-site-manager",
+      "name": "mrabbani/mcp-site-manager",
+      "description": "Manage WordPress from Claude, ChatGPT, Cursor and other MCP clients via the MCP Adapter.",
+      "readme_snippet": "> Manage WordPress from Claude, ChatGPT, Cursor and any other MCP client. [![License: GPL v2+](https://img.shields.io/badge/License-GPL_v2%2B-blue.svg)](https://www.gnu.org/licenses/gpl-2.0) [![PHP 8.0+](https://img.shields.io/badge/PHP-8.0%2B-777bb4.svg)](https://www.php.net/releases/8.0/) [![WordPress 6.8+](https://img.shields.io/badge/WordPress-6.8%2B-21759b.svg)](https://wordpress.org/download/) MCP Site Manager exposes ~74 WordPress capabilities — content, taxonomies, media, comments, users",
+      "stars": 0,
+      "created_at": "2026-05-10T12:32:20Z",
+      "topics": [
+        "abilities-api",
+        "ai",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "mcp",
+        "model-context-protocol",
+        "wordpress",
+        "wordpress-plugin"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/ShoppingResult/shoppingscraper-cli",
+      "name": "ShoppingResult/shoppingscraper-cli",
+      "description": "Price scraper CLI for Amazon, Google Shopping, Bol.com, and Coolblue — scrape prices, offers, buy-box, variants, reviews. Agent-friendly JSON envelope, MCP server mode, ships with SKILL.md for Claude Desktop / Cursor / Code.",
+      "readme_snippet": "> **Price scraper CLI** for Amazon, Google Shopping, Bol.com, and Coolblue. Scrape prices, offers, buy-box winners, variants, and reviews from your terminal — or wire it into Claude Desktop / Cursor / Claude Code as a native MCP tool. [![npm version](https://img.shields.io/npm/v/@shoppingscraper/cli.svg)](https://www.npmjs.com/package/@shoppingscraper/cli) [![CI](https://github.com/ShoppingResult/shoppingscraper-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/ShoppingResult/shoppings",
+      "stars": 0,
+      "created_at": "2026-05-10T11:23:30Z",
+      "topics": [
+        "ai-agent",
+        "amazon-price-scraper",
+        "buybox-scraper",
+        "claude-desktop",
+        "cli",
+        "ean-lookup",
+        "ecommerce-price-scraper",
+        "ecommerce-scraper",
+        "google-shopping-scraper",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "price-comparison-api",
+        "price-monitoring",
+        "price-scraper",
+        "price-scraper-cli",
+        "price-tracking",
+        "shopping-scraper",
+        "shoppingscraper",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/qualuo/mcpify",
+      "name": "qualuo/mcpify",
+      "description": "Turn any OpenAPI spec or curl command into an MCP server. One command. No code.",
+      "readme_snippet": "<div align=\"center\"> [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![CI](https://img.shields.io/github/actions/workflow/status/qualuo/mcpify/ci.yml?branch=main)](https://github.com/qualuo/mcpify/actions) </div> ```bash npm install -g https://github.com/qualuo/mcpify/releases/latest/download/mcpify.tgz mcpify https://petstore3.swagger.io/api/v3/openapi.json ``` ``` ✓ mcpify: Petstore v1.0.0 — 19 tools base: https://petstore3.swagger.io/api/v3 transport: stdio ``` ",
+      "stars": 0,
+      "created_at": "2026-05-10T11:26:02Z",
+      "topics": [
+        "ai-agents",
+        "api",
+        "claude",
+        "cli",
+        "llm-tools",
+        "mcp",
+        "model-context-protocol",
+        "openapi",
+        "swagger",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/validate-mcp",
+      "name": "MukundaKatta/validate-mcp",
+      "description": "MCP server: validate JSON against a JSON Schema (draft-07 / 2019-09 / 2020-12).",
+      "readme_snippet": "[![npm](https://img.shields.io/npm/v/@mukundakatta/validate-mcp.svg)](https://www.npmjs.com/package/@mukundakatta/validate-mcp) [![mcp](https://img.shields.io/badge/protocol-MCP-blue.svg)](https://modelcontextprotocol.io) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) MCP server: validate JSON data against a JSON Schema. Backed by ajv + ajv-formats. Returns every error (not just the first) with a JSON-pointer path so the model can fix the offending field. ```json { \"sch",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:31Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/jamius19/unity-ai-context-bridge-mcp",
+      "name": "jamius19/unity-ai-context-bridge-mcp",
+      "description": "A Node MCP server that feeds AI tools Unity GameObjects, assets, and other resources that are selected by the user. Think of it like when you drag source code in Cursor, Antigravity, Github Copilot window to add that file to context, but for Unity.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T15:51:44Z",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "mcp-server",
+        "unity"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/rupeshbharambe24/argus-medrec",
+      "name": "rupeshbharambe24/argus-medrec",
+      "description": "Six composable medication-safety MCP tools for healthcare AI agents — drug interactions, renal dose checks, Beers criteria, home-vs-hospital reconciliation, and clinician-ready notes. SHARP-on-MCP compliant. Built for Agents Assemble.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T14:14:01Z",
+      "topics": [
+        "agents-assemble",
+        "beers-criteria",
+        "clinical-decision-support",
+        "drug-interactions",
+        "fastmcp",
+        "fhir",
+        "fhir-r4",
+        "gemini",
+        "healthcare",
+        "mcp",
+        "mcp-server",
+        "medication-reconciliation",
+        "prompt-opinion",
+        "python",
+        "renal-dosing",
+        "rxnorm",
+        "shap",
+        "sharp-on-mcp",
+        "synthea",
+        "xgboost"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/linyshdhhcb/mcp-china-geonames-server",
+      "name": "linyshdhhcb/mcp-china-geonames-server",
+      "description": "这是一个 Model Context Protocol (MCP) 服务器实现，用于访问中国·国家地名信息库。它使 AI 助手能够查询中国的行政区划和地名数据。",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T06:48:54Z",
+      "topics": [
+        "mcp-server",
+        "python"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/lhqezio/MegaResearcher",
+      "name": "lhqezio/MegaResearcher",
+      "description": "Research-team-swarm plugin for Claude Code. Spec-driven workflows: gap-finding, novel hypothesis generation with falsification criteria, adversarial red-team critique. Bundles HF/arxiv/web/GitHub MCP tools and integrates deeply with the superpowers skill library.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T06:08:42Z",
+      "topics": [
+        "agent-swarm",
+        "claude-code",
+        "claude-code-plugin",
+        "huggingface",
+        "hypothesis-generation",
+        "literature-review",
+        "mcp-server",
+        "ml-research",
+        "red-team",
+        "spec-driven-development"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/timestamp-mcp",
+      "name": "MukundaKatta/timestamp-mcp",
+      "description": "MCP server: parse, format, and convert timestamps and date strings.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:19Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/lixiuyin/meeting-agent",
+      "name": "lixiuyin/meeting-agent",
+      "description": "A full-stack multimodal meeting intelligence system with layered RAG, long-term memory, and skill-based generation.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T00:26:34Z",
+      "topics": [
+        "ai-agent",
+        "fastapi",
+        "hybrid-search",
+        "knowledge-graph",
+        "langchain",
+        "mcp-server",
+        "meeting-notes",
+        "multimodal",
+        "rag",
+        "speaker-diarization"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/diff-mcp",
+      "name": "MukundaKatta/diff-mcp",
+      "description": "MCP server: structured line-by-line diff between two strings via Myers LCS.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:23Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/rdmgator12/awesome-lm-studio-connectors",
+      "name": "rdmgator12/awesome-lm-studio-connectors",
+      "description": "A curated directory of LM Studio MCP integrations and connectors — local-first AI runtime with cloud connector support, organized by category.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T14:15:36Z",
+      "topics": [
+        "ai",
+        "awesome",
+        "awesome-list",
+        "connectors",
+        "directory",
+        "llm",
+        "lm-studio",
+        "lmstudio",
+        "local-llm",
+        "mcp",
+        "mcp-server"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/uuid-mcp",
+      "name": "MukundaKatta/uuid-mcp",
+      "description": "MCP server: generate and validate UUID v4 and v7 (RFC 9562).",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:12Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/sykuang/rednote-mcp",
+      "name": "sykuang/rednote-mcp",
+      "description": "Xiaohongshu (rednote / 小红书 overseas) MCP server — let Claude Desktop, Cursor and any MCP client search, read, comment, like and publish notes. Node.js + Playwright, install via npx.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T07:16:32Z",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "claude-desktop",
+        "cursor",
+        "mcp",
+        "mcp-server",
+        "nodejs",
+        "playwright",
+        "rednote",
+        "rednote-mcp",
+        "typescript",
+        "xhs",
+        "xiaohongshu",
+        "xiaohongshu-mcp"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/fingerprint-mcp",
+      "name": "MukundaKatta/fingerprint-mcp",
+      "description": "MCP server: hash text with sha256/sha512/sha1/md5 and hex/base64/base64url output.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:04Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/regex-mcp",
+      "name": "MukundaKatta/regex-mcp",
+      "description": "MCP server: test a regex against text and return matches with positions and capture groups.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:27Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/RsGoksel/MechCP",
+      "name": "RsGoksel/MechCP",
+      "description": "Hardened MCP server giving AI agents real-browser automation: CDP-level control, dynamic Python hooks, full element cloning, AST-sandboxed for safe AI-supplied code.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T08:37:01Z",
+      "topics": [
+        "ai-agents",
+        "browser-automation",
+        "chrome-devtools-protocol",
+        "claude",
+        "fastmcp",
+        "mcp",
+        "mcp-server",
+        "nodriver",
+        "python",
+        "security"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/cUDGk/claude-sessions-mcp",
+      "name": "cUDGk/claude-sessions-mcp",
+      "description": "起動中の Claude Code タブをセッションIDとタブ名で取得する MCP サーバ — Windows / Python / FastMCP",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T15:23:41Z",
+      "topics": [
+        "claude",
+        "claude-code",
+        "mcp",
+        "mcp-server",
+        "python",
+        "windows"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/zekebuilds-lab/mcp-pay-gate",
+      "name": "zekebuilds-lab/mcp-pay-gate",
+      "description": "Dual-rail MCP payment middleware: L402 Lightning + x402-bip122-exact. Drop-in Express middleware for MCP servers.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T07:08:22Z",
+      "topics": [
+        "l402",
+        "lightning",
+        "mcp",
+        "mcp-server",
+        "x402"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/MukundaKatta/base64-mcp",
+      "name": "MukundaKatta/base64-mcp",
+      "description": "MCP server: encode/decode text in base64, base64url, hex, and percent-encoding.",
+      "readme_snippet": "",
+      "stars": 0,
+      "created_at": "2026-05-10T16:39:08Z",
+      "topics": [
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/KevinBonnoron/native-mcp",
+      "name": "KevinBonnoron/native-mcp",
+      "description": "A suite of MCP (Model Context Protocol) servers packaged as a single static Go binary. Drop-in for Claude Code, Claude Desktop, Cursor, Cline, Zed and any MCP-aware client. No Node, no Python, no uv.",
+      "readme_snippet": "",
+      "stars": 1,
+      "created_at": "2026-05-10T12:22:39Z",
+      "topics": [
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-desktop",
+        "cli",
+        "cursor",
+        "developer-tools",
+        "go",
+        "golang",
+        "json-rpc",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "single-binary",
+        "static-binary",
+        "stdio"
+      ]
+    }
+  ]
+}

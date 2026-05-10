@@ -1,0 +1,12 @@
+[project]
+name = "scout"
+version = "0.1.0"
+description = "Автоматический разведчик экосистемы MCP и AI-инструментов"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.27.1",
+    "requests>=2.33.1",
+]
+
+[project.scripts]
+scout-mcp = "scout_mcp:main"
